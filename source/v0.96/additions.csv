@@ -1,0 +1,114 @@
+﻿resource,id,english,chinese
+Front_End.lte,427,Ukrainian,乌克兰语
+Front_End.lte,435,Chinese (Simplified),简体中文
+Front_End.lte,436,Renderer,渲染器
+Front_End.lte,437,DirectX 11,DirectX 11
+Front_End.lte,438,DirectX 9,DirectX 9
+Front_End.lte,439,DirectX 11 could not be used. The game is now using DirectX 9. You can change this in Options.,无法使用 DirectX 11，已切换至 DirectX 9。你可以在选项中更改此设置。
+Front_End.lte,440,Horde,魔潮
+Front_End.lte,441,Survive endless waves of hordelings and Nightvols.,抵挡一波又一波的魔物与夜魇，尽力生存下去。
+Front_End.lte,442,WAVE ,"波次 "
+Front_End.lte,443, - NIGHTVOL INCOMING!, - 夜魇来袭！
+Front_End.lte,444,WAVE CLEARED!,本波敌人已消灭！
+Front_End.lte,445,PREPARE FOR THE NEXT WAVE,准备迎击下一波
+Front_End.lte,446,ALL PLAYERS DEFEATED,所有玩家均已战败
+Front_End.lte,447,Highest Wave: ,"最高波次： "
+Front_End.lte,448,Hordelings Defeated: ,"击杀魔物： "
+Front_End.lte,449,Nightvols Defeated: ,"击杀夜魇： "
+Front_End.lte,450,War Parties Defeated: ,"击溃战团： "
+Front_End.lte,451,Time Survived: ,"生存时间： "
+Front_End.lte,452,NO FREE SLOT FOR HORDE OWNER.,没有空余的玩家位置供魔潮使用。
+Front_End.lte,453,MODs,模组
+Front_End.lte,454,Mod Details,模组详情
+Ingame_Menu.lte,27,Mod Details,模组详情
+Ingame_Messages.lte,34,Team Combat Alerts,队伍战斗警报
+WOTW_Front_End.lte,383,Unable to connect to Galaxy network,无法连接 Galaxy 网络
+WOTW_Front_End.lte,384,Authorizing Galaxy network...,正在验证 Galaxy 网络身份……
+WOTW_Front_End.lte,385,Creating lobby...,正在创建大厅……
+WOTW_Front_End.lte,386,Joining lobby...,正在加入大厅……
+WOTW_Front_End.lte,440,Horde,魔潮
+WOTW_Front_End.lte,441,Survive endless waves of hordelings and Nightvols.,抵挡一波又一波的魔物与夜魇，尽力生存下去。
+WOTW_Front_End.lte,442,WAVE ,"波次 "
+WOTW_Front_End.lte,443, - NIGHTVOL INCOMING!, - 夜魇来袭！
+WOTW_Front_End.lte,444,WAVE CLEARED!,本波敌人已消灭！
+WOTW_Front_End.lte,445,PREPARE FOR THE NEXT WAVE,准备迎击下一波
+WOTW_Front_End.lte,446,ALL PLAYERS DEFEATED,所有玩家均已战败
+WOTW_Front_End.lte,447,Highest Wave: ,"最高波次： "
+WOTW_Front_End.lte,448,Hordelings Defeated: ,"击杀魔物： "
+WOTW_Front_End.lte,449,Nightvols Defeated: ,"击杀夜魇： "
+WOTW_Front_End.lte,450,War Parties Defeated: ,"击溃战团： "
+WOTW_Front_End.lte,451,Time Survived: ,"生存时间： "
+WOTW_Front_End.lte,452,NO FREE SLOT FOR HORDE OWNER.,没有空余的玩家位置供魔潮使用。
+WOTW_Front_End.lte,1086,Updating Steam Workshop items...,正在更新 Steam 创意工坊项目……
+WOTW_Front_End.lte,1087,Steam Workshop items updated.,Steam 创意工坊项目已更新。
+WOTW_Front_End.lte,1088,Your vote was recorded.,投票成功。
+WOTW_Front_End.lte,1089,Your vote could not be sent.,未能提交你的投票。
+WOTW_Front_End.lte,1090,Upload,上传
+WOTW_Front_End.lte,1091,Upvote,点赞
+WOTW_Front_End.lte,1092,Downvote,点踩
+WOTW_Front_End.lte,1093,Upload to Steam Workshop,上传至 Steam 创意工坊
+WOTW_Front_End.lte,1094,File,文件
+WOTW_Front_End.lte,1095,Title,标题
+WOTW_Front_End.lte,1096,Description,说明
+WOTW_Front_End.lte,1097,Uploading %s...,正在上传 %s……
+WOTW_Front_End.lte,1098,"Steam will finish publishing in the background, which can take a while. You can edit the item on the Workshop site at any time.",Steam 将在后台发布，可能需要一些时间。你可以随时前往创意工坊编辑此项目。
+WOTW_Front_End.lte,1099,The upload was cancelled.,上传已取消。
+WOTW_Front_End.lte,1101,Choose a file to upload.,请选择要上传的文件。
+WOTW_Front_End.lte,1102,Enter a title for the item.,请输入项目标题。
+WOTW_Front_End.lte,1103,"You are not running a mod, so there is nothing to upload. Install a mod and start a game with it first.",当前没有可上传的模组。请先安装模组，并用它开始一局游戏。
+WOTW_Front_End.lte,1104,Uninstall,卸载
+WOTW_Front_End.lte,1105,Remove this item from your Workshop and delete it from this game?,确定从你的创意工坊移除此项目，并将其从游戏中删除吗？
+WOTW_Front_End.lte,1106,Steam rejected this field.,Steam 未接受此字段。
+WOTW_Front_End.lte,1107,The item is too large for Steam Workshop.,此项目过大，无法上传至 Steam 创意工坊。
+WOTW_Front_End.lte,1108,The Mod you have applied will be uploaded automatically. You don't need to select a file.,当前启用的模组将自动上传，无需选择文件。
+WOTW_Front_End.lte,1109,"Once your item is published, you can add a longer description and additional images on its Steam Workshop page.",项目发布后，你可以在其 Steam 创意工坊页面补充详细说明和图片。
+WOTW_Front_End.lte,1110,Click here,点击此处
+WOTW_Front_End.lte,1111,MOD Details,模组详情
+WOTW_Front_End.lte,1112,Apply,应用
+WOTW_Front_End.lte,1113,Restore Vanilla,恢复原版
+WOTW_Front_End.lte,1114,Back,返回
+WOTW_Front_End.lte,1115,MOD Manager,模组管理器
+WOTW_Front_End.lte,1116,Select a MOD to see its changes,选择模组以查看改动
+WOTW_Front_End.lte,1117,Added,新增
+WOTW_Front_End.lte,1118,Changed,修改
+WOTW_Front_End.lte,1119,Removed,移除
+WOTW_Front_End.lte,1120,No changes vs vanilla,与原版相同
+WOTW_Front_End.lte,1121,No MODs found in the Mods folder,Mods 文件夹中没有模组
+WOTW_Front_End.lte,1122,Vanilla game data is active,正在使用原版游戏数据
+WOTW_Front_End.lte,1123,The MOD has been downloaded. View its details?,模组已下载。是否查看详情？
+WOTW_Front_End.lte,1124,Cannot compare: vanilla Battle Realms.xlsx is missing or modified,无法比较：原版 Battle Realms.xlsx 缺失或已被修改。
+WOTW_Front_End.lte,1125,MOD applied,模组已启用
+WOTW_Front_End.lte,1126,Vanilla game data restored,已恢复原版游戏数据
+WOTW_Front_End.lte,1127,No MOD is currently applied,当前未启用任何模组
+WOTW_Front_End.lte,1128,Unit,单位
+WOTW_Front_End.lte,1129,Building,建筑
+WOTW_Front_End.lte,1130,Ability,能力
+WOTW_Front_End.lte,1131,Table,表格
+WOTW_Front_End.lte,1132,Fields,字段
+WOTW_Front_End.lte,1133,Added rows,新增行
+WOTW_Front_End.lte,1134,Removed rows,移除行
+WOTW_Front_End.lte,1135,Changed rows,修改行
+WOTW_Front_End.lte,1136,Yes,是
+WOTW_Front_End.lte,1137,No,否
+WOTW_Front_End.lte,1138,Unknown,未知
+WOTW_Front_End.lte,1139,MOD,模组
+WOTW_Front_End.lte,1140,Vanilla,原版
+WOTW_Front_End.lte,1141,Units,单位
+WOTW_Front_End.lte,1142,Buildings,建筑
+WOTW_Front_End.lte,1143,Abilities,能力
+WOTW_Front_End.lte,1144,Other Changes,其他改动
+WOTW_Front_End.lte,1145,Available Mods,可用模组
+WOTW_Front_End.lte,1146,Changes,改动
+WOTW_Front_End.lte,1147,Change Details,改动详情
+WOTW_Front_End.lte,1148,Legend:,图例：
+WOTW_Front_End.lte,1149,Buff,增强
+WOTW_Front_End.lte,1150,Nerf,削弱
+WOTW_Front_End.lte,1151,Neutral,中性
+WOTW_Front_End.lte,1152,Weapons,武器
+WOTW_Front_End.lte,1153,Weapon,武器
+WOTW_Front_End.lte,1154,Used by:,使用者：
+WOTW_Front_End.lte,1155,+ Added   ~ Changed   - Removed,+ 新增   ~ 修改   - 移除
+WOTW_Front_End.lte,1156,Innate Ability,天生能力
+WOTW_Front_End.lte,1157,The host has applied a MOD,房主已启用模组
+WOTW_Front_End.lte,1158,Loading MOD details...,正在加载模组详情……
+WOTW_Ingame_Messages.lte,34,Team Combat Alerts,队伍战斗警报

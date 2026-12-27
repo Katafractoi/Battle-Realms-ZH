@@ -1,0 +1,5 @@
+# Manifests, CSV and patches must survive Windows checkouts byte-for-byte.
+* -text
+*.gz binary
+# The signed-off manifest is generated with CRLF; preserve its exact bytes.
+resources/patch-manifest.json whitespace=cr-at-eol

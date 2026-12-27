@@ -1,0 +1,542 @@
+{
+  "version": "v0.96",
+  "steamBuild": "27655118",
+  "profiles": [
+    {
+      "version": "v0.95",
+      "steamBuild": "25733254",
+      "files": [
+        {
+          "path": "AIProfiles\\Arah.ini",
+          "sourceSha256": "A678CC93AFCA6A5ECF50CBF9F494131372F1695927467CD89D5442C2971A632C",
+          "targetSha256": "60E1F3D3DBFDB90899766C2154B81E49BA915FFD38AC6C4C36E0C5BFA28D4142",
+          "sourceBytes": 208,
+          "targetBytes": 208
+        },
+        {
+          "path": "AIProfiles\\Budo.ini",
+          "sourceSha256": "8AC5D2D3BEF1DA6E63249B0691F2604BC837BDB0004D585622AE41C8837431ED",
+          "targetSha256": "BF22CC132B3BBC344E0FEC17BB2DA1A3AD433643E8B316B95BDF27A9E2F7F406",
+          "sourceBytes": 210,
+          "targetBytes": 210
+        },
+        {
+          "path": "AIProfiles\\Gaihla.ini",
+          "sourceSha256": "054F0A0C3DF00451D174E5A04698301B835A1B831075568E865F80949AFF5327",
+          "targetSha256": "AC55E41AC9778E6912E36CE53A4B506A4D77ED5303EFDFF0F0943EF204E45E27",
+          "sourceBytes": 207,
+          "targetBytes": 205
+        },
+        {
+          "path": "AIProfiles\\Garrin.ini",
+          "sourceSha256": "AFABDC042045E39444930762A11CF8B4042C092736A85E2C49689B6179371804",
+          "targetSha256": "2A3C6ACEDFA784B1F2B865715B1CC11D053F1282D36B0AFBD37EB5861A7B0D39",
+          "sourceBytes": 213,
+          "targetBytes": 211
+        },
+        {
+          "path": "AIProfiles\\Grayback.ini",
+          "sourceSha256": "DBC01D6AD9EEA42964C063D3822C745B8CD54F96DAC686FC32423D3FDD56AF8B",
+          "targetSha256": "9B46C02D4802B541E843FC7ADAE09D22A028064043601910E0A4846C379BD2C3",
+          "sourceBytes": 217,
+          "targetBytes": 213
+        },
+        {
+          "path": "AIProfiles\\Issyl.ini",
+          "sourceSha256": "77C8261BB560793F58F81D8C7AA86E99915B0FDB6EEB5B094F76D07246131F79",
+          "targetSha256": "2E3B09EAFC4E4D55ED447026B5103CD6866266EC6BABE2F5675D56E3C74B6C7D",
+          "sourceBytes": 213,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Kazan.ini",
+          "sourceSha256": "243FAB5F3E82D775E6B3C6F5EEE546A76F46CBC589F4404610DC8FCAF11E4C01",
+          "targetSha256": "8B79CECB56D0FE1E1977A5B31CB5AD5E8372FD8CBC697682533BC85BFA929073",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Kenji.ini",
+          "sourceSha256": "3F1C0436072B4460595497641ADD720B8D7658EAD50C7D581E6372836F0DCDB2",
+          "targetSha256": "0B74C37E0DFF2CF9F351E4891A2D90B2ED018B28B1E3C84120B4F3B89FAFF2CD",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Longtooth.ini",
+          "sourceSha256": "675413C839F3B4CAF9E2B51730CC01744FF7CA8F5C8AFE47F21456097CF48141",
+          "targetSha256": "4C0E7A32FE520A078883F064C482994B1727B4DE1A3C8EA3322F0156BE9D75E1",
+          "sourceBytes": 219,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Necromancer.ini",
+          "sourceSha256": "2635D024DE2448AECB0C6BDADD4F1820B462DA7D090E90E385B6DBD743B54747",
+          "targetSha256": "77F1AEC88E86F94A305EA2035EE54F0302A2CC6B8D3E9F437A9792BAD0E989F8",
+          "sourceBytes": 218,
+          "targetBytes": 215
+        },
+        {
+          "path": "AIProfiles\\Nightvol.ini",
+          "sourceSha256": "86AFD782798C38C9408DA62E4F6B92204293DF0A9D11E1F3719869D340D23416",
+          "targetSha256": "98497081432D5A28A7FE5E1AC6AA7235152D79CD90C6D6B68F873EB1B2707D5C",
+          "sourceBytes": 228,
+          "targetBytes": 224
+        },
+        {
+          "path": "AIProfiles\\Otomo.ini",
+          "sourceSha256": "2CC7440DD5718B510C872D2F5875F2F4485F95059211292E13E3F83E0B023E1F",
+          "targetSha256": "DC6EEB6A0F9A2713E723C643D149A32A1BF19A363CC0276CAF99A1DA22ED4D27",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Shale Lord.ini",
+          "sourceSha256": "A00F8EBA5225DC53F30DFE9E4A5BD1168D16E5E02304A62E066B9F595CB14D96",
+          "targetSha256": "014316097A76BAA1C40CD14642D31919B2B02D6C3184F6A7F37043C5F6E8E8F9",
+          "sourceBytes": 218,
+          "targetBytes": 216
+        },
+        {
+          "path": "AIProfiles\\Shinja.ini",
+          "sourceSha256": "B640DB26C3123780792981AF65598B125EF87D95E86C0112DDDA5EE1330D8987",
+          "targetSha256": "09258C6141DA36441AD48F1568943BD7C9E7A81B431878E8FAA69C2C7B68B1ED",
+          "sourceBytes": 215,
+          "targetBytes": 213
+        },
+        {
+          "path": "AIProfiles\\Soban.ini",
+          "sourceSha256": "3504F6E382553C6E9EC3ADDD80F74D5CA37724B8AEF6A99206168097AFF2D5FE",
+          "targetSha256": "FE3407B3DD51CE7062B6A14AF11B21635A24B00A8BA75101F4B2AE9798F020F5",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Tao.ini",
+          "sourceSha256": "3AE71975DB6DD2CE32FB2EA264D5AD5CF54688B3CA1F8A09AD55675E014AC80D",
+          "targetSha256": "647926225F686F5E2FD9CD7BFE44B4F40C27C6BA5C0A0114CF3436FFB924AA46",
+          "sourceBytes": 215,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Taro.ini",
+          "sourceSha256": "3F33E90F65261DDE3D1E6FD7C1DF52B566BDFC00D3AD9035C5EFC84D7BC0BC17",
+          "targetSha256": "CD6DAB151780EA0FAAFAC6EC440FE781FB6F11916A69214E1174221DDAA2A7D6",
+          "sourceBytes": 211,
+          "targetBytes": 211
+        },
+        {
+          "path": "AIProfiles\\Teppo.ini",
+          "sourceSha256": "4677D2A07EB0EC9BECE5EA499842340840FE0AF3CB6B454DBF07D62827E0BD75",
+          "targetSha256": "6AD23CA76663C8A13CE22F7AC4320ABD0FD855761EFF92077B70D0099D0B5E41",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Utara.ini",
+          "sourceSha256": "E4028BB211FDDB9AE8F1545A92E3C06C45CB72C21425C447FFE2EF39A586B12D",
+          "targetSha256": "9B52F241DC2EB3A0967AC6F3C781645B80E5ADDD89E16192CDDD43C90F07380B",
+          "sourceBytes": 213,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Vetkin.ini",
+          "sourceSha256": "EB6A4BA218A82982BAA81F0CAFBA351AF54EABF8B50CE3A7AA536D5FADEF73DE",
+          "targetSha256": "5C04DDA4DAED92BD9AD61815341942B39125768E7F758441D2CF278C7D4E8BB6",
+          "sourceBytes": 212,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Wildeye.ini",
+          "sourceSha256": "4E0EFBD08D5F1DB2C6B537D0D273692417AEB1A8DAFF734E45ED226195665F60",
+          "targetSha256": "51779A7AB5ABE3C903F8C0DDD3C0CC95BE6D470F348C0E3758AEF8D3A2CEDBA6",
+          "sourceBytes": 217,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Yvaine.ini",
+          "sourceSha256": "5D39C0E3955CAFE9A85345C645609F594EAAD6E753727A9319655F6A4D4C8823",
+          "targetSha256": "58634856EEF5555735D76F924351808471A599521EA97DA7541ED7B5B7307FEA",
+          "sourceBytes": 217,
+          "targetBytes": 217
+        },
+        {
+          "path": "AIProfiles\\Zymeth.ini",
+          "sourceSha256": "AF9B6712BB84E96E807996EAFF5048AD0A1CC918FBF97D6EADC5FCF9DE91695C",
+          "targetSha256": "3C86A2CD390DC7494EFC1327B3574B23F778FD7D1FF38C057ACB6B8E52B40818",
+          "sourceBytes": 215,
+          "targetBytes": 215
+        },
+        {
+          "path": "Interface\\Interface_Text.H2O",
+          "sourceSha256": "5EF9C33F7C650249E6236E57EC73AA76D36FCE69ACBCB66F5B893E4E6FC16D3B",
+          "targetSha256": "6078328C4D29E62A6F1472B4D2A5983D896193E7C5BFD4EBD1A698080197D1C6",
+          "sourceBytes": 2998491,
+          "targetBytes": 68632456
+        },
+        {
+          "path": "Levels\\Levels_Multi.H2O",
+          "sourceSha256": "CE6DD49185A7576E9C0064D9F51A508C79819B0F5C7EDF4B96F6B80EA1727A03",
+          "targetSha256": "B01F7F37280502324067D99A28441D6D6841C1E00E514BAAE95B90AFF49F0C4A",
+          "sourceBytes": 42809522,
+          "targetBytes": 42814520
+        },
+        {
+          "path": "Sound\\Dialogue\\Dragon_Dialogue.H2O",
+          "sourceSha256": "3FE0B82B154B4ADF8D43447760F35C2524B09DB18DB291B4158D226D56E20D2A",
+          "targetSha256": "FC6CD7C95A7157EFCC1504C3EDE9648D90C2E687BE65787003D019D924459C22",
+          "sourceBytes": 45645936,
+          "targetBytes": 45647408
+        },
+        {
+          "path": "Sound\\Dialogue\\Kenji_Dialogue.H2O",
+          "sourceSha256": "3A4575128C9A65D623B42296A0793F32B5A7E1485EB02A76E43313AA8A04FF31",
+          "targetSha256": "EC86DD9DCD91FA7A7A80569A5196C684C379168F34F5B65750A3968B34A4347A",
+          "sourceBytes": 130151318,
+          "targetBytes": 130154305
+        },
+        {
+          "path": "Sound\\Dialogue\\Lotus_Dialogue.H2O",
+          "sourceSha256": "B4B0F9D9934F65BB6B8096ABE1C7B2AE4A099DFFE0A32EAC270BA0A7766DDCB8",
+          "targetSha256": "43C919E1C1855C4F0D3765469C4A116EFBF834BCC30027B31E5648C96B43D35E",
+          "sourceBytes": 27362168,
+          "targetBytes": 27362500
+        },
+        {
+          "path": "Sound\\Dialogue\\Otomo_Dialogue.H2O",
+          "sourceSha256": "F9A5C23112493CA07A2369A063C08B0312E107E713A23846B96B1A41FFBE7165",
+          "targetSha256": "8C6D214984DA344F9C881BE8C61787F2A72CFB0DD196B97FC13914D8AD41758A",
+          "sourceBytes": 67000211,
+          "targetBytes": 67001403
+        },
+        {
+          "path": "Sound\\Dialogue\\Serpent_Dialogue.H2O",
+          "sourceSha256": "E8366541AFF4F36E83B1409D284C85CE582878277C9B9DA6A659BDB4FAF5BD60",
+          "targetSha256": "45EE833FE1B943D9566839407A62EC31021D33F90BB862B1DE7173EF47B2E5AF",
+          "sourceBytes": 60925318,
+          "targetBytes": 60926016
+        },
+        {
+          "path": "Sound\\Dialogue\\Shinja_Dialogue.H2O",
+          "sourceSha256": "984E0A7743E4F56A58088D2BD10D1C254809EA7A6FBB65B56044A1DEE638A637",
+          "targetSha256": "DC810D90B8E3EB5B23305522538B68115A2841DB952F4E669259E25989C1ADE6",
+          "sourceBytes": 65535924,
+          "targetBytes": 65536969
+        },
+        {
+          "path": "Sound\\Dialogue\\Unaligned_Dialogue.H2O",
+          "sourceSha256": "B3E9C5546641DC551D8ED94066A82AD892FD967603DBE856C1441C2DC53B1DF3",
+          "targetSha256": "D3617E43B4DB6241DDB64C1852D206FC545E7A701C8124D150C736560724B6CB",
+          "sourceBytes": 52376625,
+          "targetBytes": 52377509
+        },
+        {
+          "path": "Sound\\Dialogue\\Wolf_Dialogue.H2O",
+          "sourceSha256": "EF73EC07F27C9F892076F1D93D8EFFD3D4A92F98B476269348A6ED2DFBF5CE9F",
+          "targetSha256": "05500A04F0CDC34AC2B17492640FB5C73C119407EB175EB46EF8173CDE45A5CD",
+          "sourceBytes": 13133228,
+          "targetBytes": 13133300
+        },
+        {
+          "path": "Sound\\Dialogue\\WOTW_Lotus_Dialogue.H2O",
+          "sourceSha256": "6BB452A4531555306B2C1162653FEE1524B9506873B0CA2A3D2F65171BE2A2DC",
+          "targetSha256": "2A4F850111562F9ABBBF05661F59701B390061F08D462D9E484B86E990763BF0",
+          "sourceBytes": 49310665,
+          "targetBytes": 49310914
+        },
+        {
+          "path": "Sound\\Dialogue\\WOTW_Serpent_Dialogue.H2O",
+          "sourceSha256": "0B50C67424FABA992E729A7050112DDBF34FEDCD31B5C461F7594334DE0B1230",
+          "targetSha256": "24F43AC55FD92932191A2724D9EAB98B53382B402AD33B799E2478468DBF7619",
+          "sourceBytes": 57277684,
+          "targetBytes": 57278106
+        },
+        {
+          "path": "Sound\\Dialogue\\WOTW_Wolf_Dialogue.H2O",
+          "sourceSha256": "61B9846E4C4EB8544677A23FDDA5E0E8CDA0796D53541F111A0F873D28DB3560",
+          "targetSha256": "4D15066CE195998DF113A281CCC3D25B885D4C6348326379F37B687BF3D3C647",
+          "sourceBytes": 246938172,
+          "targetBytes": 246941380
+        },
+        {
+          "path": "Interface\\Interface.H2O",
+          "sourceSha256": "69F54D6F515ABC2B7664130695CADD3947B853CAF19E7F6FD412EA04BA1A3492",
+          "targetSha256": "01AEF3FAAC48B6DBBDBE482034340521BF8F5AA5F0A608AE0C8CEBB9544BB935",
+          "sourceBytes": 76479864,
+          "targetBytes": 76515156
+        }
+      ],
+      "id": "v0.95-r2",
+      "manifestSha256": "28A57FEA068E4CECFE31C29A2DC6982ED17F0FADF7AA82E6D643EF3B84A72258",
+      "sourcePackageSha256": "3B4461D032D4410B0B62C06FB66C6D0EE41A283D76F783E2015C74C825045F25"
+    },
+    {
+      "id": "v0.95-legacy-r1",
+      "sourcePackageSha256": "E3F9B8AEDE1519F686F657769B59DA12F6FF7F8CAC742176A301CEC186C9A186",
+      "manifestSha256": "2D63659BB576C0827BE769302DA173AAE5CD8670154D9144D8640F74B766B826",
+      "files": [
+        {
+          "path": "AIProfiles\\Arah.ini",
+          "sourceSha256": "A678CC93AFCA6A5ECF50CBF9F494131372F1695927467CD89D5442C2971A632C",
+          "targetSha256": "60E1F3D3DBFDB90899766C2154B81E49BA915FFD38AC6C4C36E0C5BFA28D4142",
+          "sourceBytes": 208,
+          "targetBytes": 208
+        },
+        {
+          "path": "AIProfiles\\Budo.ini",
+          "sourceSha256": "8AC5D2D3BEF1DA6E63249B0691F2604BC837BDB0004D585622AE41C8837431ED",
+          "targetSha256": "BF22CC132B3BBC344E0FEC17BB2DA1A3AD433643E8B316B95BDF27A9E2F7F406",
+          "sourceBytes": 210,
+          "targetBytes": 210
+        },
+        {
+          "path": "AIProfiles\\Gaihla.ini",
+          "sourceSha256": "054F0A0C3DF00451D174E5A04698301B835A1B831075568E865F80949AFF5327",
+          "targetSha256": "AC55E41AC9778E6912E36CE53A4B506A4D77ED5303EFDFF0F0943EF204E45E27",
+          "sourceBytes": 207,
+          "targetBytes": 205
+        },
+        {
+          "path": "AIProfiles\\Garrin.ini",
+          "sourceSha256": "AFABDC042045E39444930762A11CF8B4042C092736A85E2C49689B6179371804",
+          "targetSha256": "2A3C6ACEDFA784B1F2B865715B1CC11D053F1282D36B0AFBD37EB5861A7B0D39",
+          "sourceBytes": 213,
+          "targetBytes": 211
+        },
+        {
+          "path": "AIProfiles\\Grayback.ini",
+          "sourceSha256": "DBC01D6AD9EEA42964C063D3822C745B8CD54F96DAC686FC32423D3FDD56AF8B",
+          "targetSha256": "9B46C02D4802B541E843FC7ADAE09D22A028064043601910E0A4846C379BD2C3",
+          "sourceBytes": 217,
+          "targetBytes": 213
+        },
+        {
+          "path": "AIProfiles\\Issyl.ini",
+          "sourceSha256": "77C8261BB560793F58F81D8C7AA86E99915B0FDB6EEB5B094F76D07246131F79",
+          "targetSha256": "2E3B09EAFC4E4D55ED447026B5103CD6866266EC6BABE2F5675D56E3C74B6C7D",
+          "sourceBytes": 213,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Kazan.ini",
+          "sourceSha256": "243FAB5F3E82D775E6B3C6F5EEE546A76F46CBC589F4404610DC8FCAF11E4C01",
+          "targetSha256": "8B79CECB56D0FE1E1977A5B31CB5AD5E8372FD8CBC697682533BC85BFA929073",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Kenji.ini",
+          "sourceSha256": "3F1C0436072B4460595497641ADD720B8D7658EAD50C7D581E6372836F0DCDB2",
+          "targetSha256": "0B74C37E0DFF2CF9F351E4891A2D90B2ED018B28B1E3C84120B4F3B89FAFF2CD",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Longtooth.ini",
+          "sourceSha256": "675413C839F3B4CAF9E2B51730CC01744FF7CA8F5C8AFE47F21456097CF48141",
+          "targetSha256": "4C0E7A32FE520A078883F064C482994B1727B4DE1A3C8EA3322F0156BE9D75E1",
+          "sourceBytes": 219,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Necromancer.ini",
+          "sourceSha256": "2635D024DE2448AECB0C6BDADD4F1820B462DA7D090E90E385B6DBD743B54747",
+          "targetSha256": "77F1AEC88E86F94A305EA2035EE54F0302A2CC6B8D3E9F437A9792BAD0E989F8",
+          "sourceBytes": 218,
+          "targetBytes": 215
+        },
+        {
+          "path": "AIProfiles\\Nightvol.ini",
+          "sourceSha256": "86AFD782798C38C9408DA62E4F6B92204293DF0A9D11E1F3719869D340D23416",
+          "targetSha256": "98497081432D5A28A7FE5E1AC6AA7235152D79CD90C6D6B68F873EB1B2707D5C",
+          "sourceBytes": 228,
+          "targetBytes": 224
+        },
+        {
+          "path": "AIProfiles\\Otomo.ini",
+          "sourceSha256": "2CC7440DD5718B510C872D2F5875F2F4485F95059211292E13E3F83E0B023E1F",
+          "targetSha256": "DC6EEB6A0F9A2713E723C643D149A32A1BF19A363CC0276CAF99A1DA22ED4D27",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Shale Lord.ini",
+          "sourceSha256": "A00F8EBA5225DC53F30DFE9E4A5BD1168D16E5E02304A62E066B9F595CB14D96",
+          "targetSha256": "014316097A76BAA1C40CD14642D31919B2B02D6C3184F6A7F37043C5F6E8E8F9",
+          "sourceBytes": 218,
+          "targetBytes": 216
+        },
+        {
+          "path": "AIProfiles\\Shinja.ini",
+          "sourceSha256": "B640DB26C3123780792981AF65598B125EF87D95E86C0112DDDA5EE1330D8987",
+          "targetSha256": "09258C6141DA36441AD48F1568943BD7C9E7A81B431878E8FAA69C2C7B68B1ED",
+          "sourceBytes": 215,
+          "targetBytes": 213
+        },
+        {
+          "path": "AIProfiles\\Soban.ini",
+          "sourceSha256": "3504F6E382553C6E9EC3ADDD80F74D5CA37724B8AEF6A99206168097AFF2D5FE",
+          "targetSha256": "FE3407B3DD51CE7062B6A14AF11B21635A24B00A8BA75101F4B2AE9798F020F5",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Tao.ini",
+          "sourceSha256": "3AE71975DB6DD2CE32FB2EA264D5AD5CF54688B3CA1F8A09AD55675E014AC80D",
+          "targetSha256": "647926225F686F5E2FD9CD7BFE44B4F40C27C6BA5C0A0114CF3436FFB924AA46",
+          "sourceBytes": 215,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Taro.ini",
+          "sourceSha256": "3F33E90F65261DDE3D1E6FD7C1DF52B566BDFC00D3AD9035C5EFC84D7BC0BC17",
+          "targetSha256": "CD6DAB151780EA0FAAFAC6EC440FE781FB6F11916A69214E1174221DDAA2A7D6",
+          "sourceBytes": 211,
+          "targetBytes": 211
+        },
+        {
+          "path": "AIProfiles\\Teppo.ini",
+          "sourceSha256": "4677D2A07EB0EC9BECE5EA499842340840FE0AF3CB6B454DBF07D62827E0BD75",
+          "targetSha256": "6AD23CA76663C8A13CE22F7AC4320ABD0FD855761EFF92077B70D0099D0B5E41",
+          "sourceBytes": 213,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Utara.ini",
+          "sourceSha256": "E4028BB211FDDB9AE8F1545A92E3C06C45CB72C21425C447FFE2EF39A586B12D",
+          "targetSha256": "9B52F241DC2EB3A0967AC6F3C781645B80E5ADDD89E16192CDDD43C90F07380B",
+          "sourceBytes": 213,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Vetkin.ini",
+          "sourceSha256": "EB6A4BA218A82982BAA81F0CAFBA351AF54EABF8B50CE3A7AA536D5FADEF73DE",
+          "targetSha256": "5C04DDA4DAED92BD9AD61815341942B39125768E7F758441D2CF278C7D4E8BB6",
+          "sourceBytes": 212,
+          "targetBytes": 212
+        },
+        {
+          "path": "AIProfiles\\Wildeye.ini",
+          "sourceSha256": "4E0EFBD08D5F1DB2C6B537D0D273692417AEB1A8DAFF734E45ED226195665F60",
+          "targetSha256": "51779A7AB5ABE3C903F8C0DDD3C0CC95BE6D470F348C0E3758AEF8D3A2CEDBA6",
+          "sourceBytes": 217,
+          "targetBytes": 214
+        },
+        {
+          "path": "AIProfiles\\Yvaine.ini",
+          "sourceSha256": "5D39C0E3955CAFE9A85345C645609F594EAAD6E753727A9319655F6A4D4C8823",
+          "targetSha256": "58634856EEF5555735D76F924351808471A599521EA97DA7541ED7B5B7307FEA",
+          "sourceBytes": 217,
+          "targetBytes": 217
+        },
+        {
+          "path": "AIProfiles\\Zymeth.ini",
+          "sourceSha256": "AF9B6712BB84E96E807996EAFF5048AD0A1CC918FBF97D6EADC5FCF9DE91695C",
+          "targetSha256": "3C86A2CD390DC7494EFC1327B3574B23F778FD7D1FF38C057ACB6B8E52B40818",
+          "sourceBytes": 215,
+          "targetBytes": 215
+        },
+        {
+          "path": "Interface\\Interface_Text.H2O",
+          "sourceSha256": "5EF9C33F7C650249E6236E57EC73AA76D36FCE69ACBCB66F5B893E4E6FC16D3B",
+          "targetSha256": "5176231DB292D79E8E3B60BCA516C87A23B55A96F39D69E3C93AD17BB798DB25",
+          "sourceBytes": 2998491,
+          "targetBytes": 68632244
+        },
+        {
+          "path": "Levels\\Levels_Multi.H2O",
+          "sourceSha256": "CE6DD49185A7576E9C0064D9F51A508C79819B0F5C7EDF4B96F6B80EA1727A03",
+          "targetSha256": "EC9730CCBC55BD8EFD32E22026C943C036D0AD131BCA0FC428E9E32FC3FB7005",
+          "sourceBytes": 42809522,
+          "targetBytes": 42814520
+        },
+        {
+          "path": "Sound\\Dialogue\\Dragon_Dialogue.H2O",
+          "sourceSha256": "3FE0B82B154B4ADF8D43447760F35C2524B09DB18DB291B4158D226D56E20D2A",
+          "targetSha256": "FC6CD7C95A7157EFCC1504C3EDE9648D90C2E687BE65787003D019D924459C22",
+          "sourceBytes": 45645936,
+          "targetBytes": 45647408
+        },
+        {
+          "path": "Sound\\Dialogue\\Kenji_Dialogue.H2O",
+          "sourceSha256": "3A4575128C9A65D623B42296A0793F32B5A7E1485EB02A76E43313AA8A04FF31",
+          "targetSha256": "EC86DD9DCD91FA7A7A80569A5196C684C379168F34F5B65750A3968B34A4347A",
+          "sourceBytes": 130151318,
+          "targetBytes": 130154305
+        },
+        {
+          "path": "Sound\\Dialogue\\Lotus_Dialogue.H2O",
+          "sourceSha256": "B4B0F9D9934F65BB6B8096ABE1C7B2AE4A099DFFE0A32EAC270BA0A7766DDCB8",
+          "targetSha256": "43C919E1C1855C4F0D3765469C4A116EFBF834BCC30027B31E5648C96B43D35E",
+          "sourceBytes": 27362168,
+          "targetBytes": 27362500
+        },
+        {
+          "path": "Sound\\Dialogue\\Otomo_Dialogue.H2O",
+          "sourceSha256": "F9A5C23112493CA07A2369A063C08B0312E107E713A23846B96B1A41FFBE7165",
+          "targetSha256": "8C6D214984DA344F9C881BE8C61787F2A72CFB0DD196B97FC13914D8AD41758A",
+          "sourceBytes": 67000211,
+          "targetBytes": 67001403
+        },
+        {
+          "path": "Sound\\Dialogue\\Serpent_Dialogue.H2O",
+          "sourceSha256": "E8366541AFF4F36E83B1409D284C85CE582878277C9B9DA6A659BDB4FAF5BD60",
+          "targetSha256": "45EE833FE1B943D9566839407A62EC31021D33F90BB862B1DE7173EF47B2E5AF",
+          "sourceBytes": 60925318,
+          "targetBytes": 60926016
+        },
+        {
+          "path": "Sound\\Dialogue\\Shinja_Dialogue.H2O",
+          "sourceSha256": "984E0A7743E4F56A58088D2BD10D1C254809EA7A6FBB65B56044A1DEE638A637",
+          "targetSha256": "DC810D90B8E3EB5B23305522538B68115A2841DB952F4E669259E25989C1ADE6",
+          "sourceBytes": 65535924,
+          "targetBytes": 65536969
+        },
+        {
+          "path": "Sound\\Dialogue\\Unaligned_Dialogue.H2O",
+          "sourceSha256": "B3E9C5546641DC551D8ED94066A82AD892FD967603DBE856C1441C2DC53B1DF3",
+          "targetSha256": "D3617E43B4DB6241DDB64C1852D206FC545E7A701C8124D150C736560724B6CB",
+          "sourceBytes": 52376625,
+          "targetBytes": 52377509
+        },
+        {
+          "path": "Sound\\Dialogue\\Wolf_Dialogue.H2O",
+          "sourceSha256": "EF73EC07F27C9F892076F1D93D8EFFD3D4A92F98B476269348A6ED2DFBF5CE9F",
+          "targetSha256": "05500A04F0CDC34AC2B17492640FB5C73C119407EB175EB46EF8173CDE45A5CD",
+          "sourceBytes": 13133228,
+          "targetBytes": 13133300
+        },
+        {
+          "path": "Sound\\Dialogue\\WOTW_Lotus_Dialogue.H2O",
+          "sourceSha256": "6BB452A4531555306B2C1162653FEE1524B9506873B0CA2A3D2F65171BE2A2DC",
+          "targetSha256": "2A4F850111562F9ABBBF05661F59701B390061F08D462D9E484B86E990763BF0",
+          "sourceBytes": 49310665,
+          "targetBytes": 49310914
+        },
+        {
+          "path": "Sound\\Dialogue\\WOTW_Serpent_Dialogue.H2O",
+          "sourceSha256": "0B50C67424FABA992E729A7050112DDBF34FEDCD31B5C461F7594334DE0B1230",
+          "targetSha256": "24F43AC55FD92932191A2724D9EAB98B53382B402AD33B799E2478468DBF7619",
+          "sourceBytes": 57277684,
+          "targetBytes": 57278106
+        },
+        {
+          "path": "Sound\\Dialogue\\WOTW_Wolf_Dialogue.H2O",
+          "sourceSha256": "61B9846E4C4EB8544677A23FDDA5E0E8CDA0796D53541F111A0F873D28DB3560",
+          "targetSha256": "4D15066CE195998DF113A281CCC3D25B885D4C6348326379F37B687BF3D3C647",
+          "sourceBytes": 246938172,
+          "targetBytes": 246941380
+        },
+        {
+          "path": "Interface\\Interface.H2O",
+          "sourceSha256": "69F54D6F515ABC2B7664130695CADD3947B853CAF19E7F6FD412EA04BA1A3492",
+          "targetSha256": "01AEF3FAAC48B6DBBDBE482034340521BF8F5AA5F0A608AE0C8CEBB9544BB935",
+          "sourceBytes": 76479864,
+          "targetBytes": 76515156
+        }
+      ],
+      "version": "v0.95",
+      "steamBuild": "25733254"
+    }
+  ]
+}
